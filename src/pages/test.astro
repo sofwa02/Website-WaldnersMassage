@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/baseLayout.astro";
+import data from "../data/data.json";
+import Card from "../components/card.astro";
+---
+
+<BaseLayout title="Home">
+  <div class="cards-grid">
+    {data.map((card) => (
+      <Card data={card} />
+    ))}
+  </div>
+</BaseLayout>
+
+<style>
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+</style>

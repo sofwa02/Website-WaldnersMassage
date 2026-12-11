@@ -1,0 +1,82 @@
+---
+import Author from "./author.astro";
+
+const { data } = Astro.props;
+---
+
+<article class = "card">
+    <img src={data.hero} alt="" />
+    <div class="content">
+        <p class="badge">{data.category}</p>
+        <p class="title">{data.title}</p>
+        <p class="description">{data.description}</p>
+        
+        <div class="author-wrap">
+<Author
+            name={data.author.name}
+            avatar={data.author.avatar}
+            time={data.time}
+        />
+        </div>
+        
+    </div>
+</article>
+
+
+<style>
+  .card {
+   border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+  }
+
+ .card > img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  .content {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    flex: 1;
+  }
+
+  .badge {
+    align-self: flex-start;
+    margin: 0;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    background: #eef2ff;
+    color: #3730a3;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+
+  .title {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .description {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #4b5563;
+  }
+
+  .author-wrap {
+    margin-top: auto;
+    padding-top: 0.9rem;
+  }
+</style>

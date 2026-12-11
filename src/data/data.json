@@ -1,0 +1,46 @@
+[
+  {
+    "author": {
+      "name": "Carrie Brewer",
+      "avatar": "/img/avatar1.jpg"
+    },
+    "title": "Why is the Tesla Cybertruck designed the way it is?",
+    "description": "An exploration into the truck's polarizing design.",
+    "category": "Technology",
+    "hero": "/img/img1.jpg",
+    "time": "2 h ago"
+  },
+  {
+    "author": {
+      "name": "Marcus Lind",
+      "avatar": "/img/avatar2.jpg"
+    },
+    "title": "How solid-state batteries could reshape electric mobility",
+    "description": "A look at faster charging times, higher energy density, and remaining manufacturing hurdles.",
+    "category": "Technology",
+    "hero": "/img/img2.jpg",
+    "time": "yesterday"
+  },
+  {
+    "author": {
+      "name": "Elena Novak",
+      "avatar": "elena-novak.jpg"
+    },
+    "title": "Designing calm interfaces for everyday productivity",
+    "description": "Why reducing visual noise and notification overload helps teams stay focused.",
+    "category": "Design",
+    "hero": "/img/avatar3.jpg",
+    "time": "2025"
+  },
+  {
+    "author": {
+      "name": "David Chen",
+      "avatar": "/img/avatar4.jpg"
+    },
+    "title": "What makes a city genuinely walkable in all four seasons?",
+    "description": "Lessons from urban planners on street lighting, bike lanes, and human-scale architecture.",
+    "category": "Urbanism",
+    "hero": "/img/img2.jpg",
+    "time": "september"
+  }
+]
