@@ -1,0 +1,201 @@
+---
+const bookingUrl = "#boka";
+---
+
+<header class="site-header">
+    <div class="nav-container">
+        <a href="/" class="logo">
+            Waldners <span class="logo-sub">Akupunktur & Massage</span>
+        </a>
+
+    <!-- Huvudmeny -->
+    <nav aria-label="Huvudmeny" class="main-nav">
+        <ul class="nav-list">
+            <li class="has-dropdown">
+                <a href="/behandlingar">
+                    Behandlingar <span class="arrow">▾</span>
+                </a>
+                <ul class="dropdown">
+                    <li>
+                        <a href="/behandlingar/kombination"></a>
+                    </li>
+                    <li>
+                        <a href="/behandlingar/kombination"></a>
+                    </li>
+                    <li>
+                        <a href="/behandlingar/kombination"></a>
+                    </li>
+                    <li>
+                        <a href="/behandlingar/kombination"></a>
+                    </li>
+                    <li>
+                        <a href="/behandlingar/kombination"></a>
+                    </li>
+                    <li>
+                        <a href="/behandlingar/kombination"></a>
+                    </li>
+                    <li>
+                        <a href="/behandlingar/kombination"></a>
+                    </li>
+                    <li>
+                        <a href="/behandlingar/kombination"></a>
+                    </li>
+                </ul>
+            </li>
+
+            <li class="has-dropdown">
+                <a href="/produkter">
+                    Produkter <span class="arrow">▾</span>
+                </a>
+                <ul class="dropdown">
+                    <li>
+                        <a href="/produkter/solidea"></a>
+                    </li>
+                    <li>
+                        <a href="/produkter/solidea"></a>
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="/for-foretag">Företagsmassage</a>
+            </li>
+
+            <li class="has-dropdown">
+                <a href="/kontact">
+                    Kontakt <span class="arrow">▾</span>
+                </a>
+                <ul class="dropdown">
+                    <li>
+                        <a href="/contact/om-mig">Om mig</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <a href={bookingUrl} class="btn-book">Boka</a>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    background-color: var(--cream);
+    border-bottom: 1px solid var(--light-green-hover);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .nav-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  /* Logotyp */
+  .logo {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    text-decoration: none;
+    line-height: 1.1;
+  }
+
+  .logo span {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--dark-green);
+  }
+
+  /* Menylista */
+  .nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .nav-list > li {
+    position: relative;
+  }
+
+  .nav-list a {
+    text-decoration: none;
+    color: var(--dark-brown);
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.5rem 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    transition: color 0.2s ease;
+  }
+
+  .nav-list a:hover {
+    color: var(--dark-green);
+  }
+
+  .arrow {
+    font-size: 0.75rem;
+  }
+
+  /* Dropdown */
+  .dropdown {
+    list-style: none;
+    margin: 0;
+    padding: 0.5rem;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 210px;
+    background-color: var(--cream);
+    border: 1px solid var(--light-green-hover);
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(47, 41, 18, 0.08);
+    display: none;
+  }
+
+  .has-dropdown:hover .dropdown,
+  .has-dropdown:focus-within .dropdown {
+    display: block;
+  }
+
+  .dropdown a {
+    display: block;
+    padding: 0.55rem 0.9rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 400;
+  }
+
+  .dropdown a:hover {
+    background-color: var(--light-green);
+    color: var(--dark-green);
+  }
+
+  /* Boka-knapp */
+  .btn-book {
+    background-color: var(--dark-orange);
+    color: var(--cream);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.65rem 1.4rem;
+    border-radius: 999px;
+    transition: background-color 0.2s ease;
+  }
+
+  .btn-book:hover {
+    background-color: var(--dark-orange-hover);
+  }
+</style>

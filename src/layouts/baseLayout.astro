@@ -1,14 +1,15 @@
 ---
 import "../styles/global.css";
+import Navbar from "../components/Navbar.astro"
 const { title = "Waldners Akupunktur & Massage" } = Astro.props;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="sv">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        
+
         <!-- Fonter, raleway + poppins --> 
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -19,14 +20,7 @@ const { title = "Waldners Akupunktur & Massage" } = Astro.props;
         <title>{title}</title>
     </head>
     <body>
-        <nav>
-            //logga till startsidan
-            <a href="/treatments">Behandlingar</a>
-            <a href="/products">Produkter</a>
-            <a href="/for-business">Företagsmassage</a>
-            <a href="/contact">Kontakt</a>
-            //boka knapp
-        </nav>
+     <Navbar /> 
 
         <main>
             <slot />
